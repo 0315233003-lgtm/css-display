@@ -17,3 +17,11 @@ body {
 .container {
     background-color: beige;
 }
+.container {
+    background-color: white;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: stretch;
+}
